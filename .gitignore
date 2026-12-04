@@ -1,0 +1,19 @@
+# Local credentials and environment files
+.env
+.env.*
+!.env.example
+
+# NetBeans local settings and build output
+/nbproject/private/
+/build/
+*.class
+
+# Packaged output (keep the database schema in dist/)
+/dist/Clinic_Sync.jar
+/dist/README.txt
+/dist/lib/
+
+# NetBeans database snapshots and operating-system files
+*.grab
+.DS_Store
+Thumbs.db
